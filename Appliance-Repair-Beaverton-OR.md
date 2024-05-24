@@ -1,0 +1,3 @@
+All Tech Appliance offers expert appliance repair services in Beaverton, OR. Our skilled technicians are trained to fix a wide range of household appliances, including refrigerators, ovens, washers, and dryers. We provide reliable, efficient, and affordable repair solutions to keep your appliances running smoothly. Visit alltechappliance.com to schedule a repair and experience top-quality service today.
+For more information please visit:
+[https://alltechappliance.com/appliance-repair-near-me-beaverton-or/](https://alltechappliance.com/appliance-repair-near-me-beaverton-or/)
